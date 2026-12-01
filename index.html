@@ -123,7 +123,7 @@
         <p class="brand-line">UR CAPITAL<span>出品</span></p>
         <h1>公司補助・企業貸款媒合工具</h1>
         <p class="lede">填一次公司條件，同時比對中央與地方政府補助計畫、政策性貸款與銀行專案。結果會告訴你符合哪幾項、金額或額度多少、資格條件、受理方式、要備哪些文件，並附官方連結。</p>
-        <p class="meta-line">資料查證日期：<b>2026 年 11 月 1 日</b>・<b>每月更新</b>（金額、資格與受理期間均查證自各機關官方公告）・全站共收錄 <b>93 項</b>（補助 71 項＋貸款 22 項）</p>
+        <p class="meta-line">資料查證日期：<b>2026 年 12 月 1 日</b>・<b>每月更新</b>（金額、資格與受理期間均查證自各機關官方公告）・補助 <b>82 項</b>（中央計畫 40 項＋地方計畫 42 項）、貸款 <b>22 項</b>，共 <b>104 項</b>（查證 2026-12-01）</p>
       </header>
 
       <div class="tabs" role="tablist" aria-label="媒合類別">
@@ -327,7 +327,7 @@
           </form>
 
           <div>
-            <p class="loan-total-line">目前收錄貸款共 <b id="loan-total">22</b> 項・全站合計 <b>93</b> 項（補助 71 項＋貸款 22 項）。其中標示「保證通道」「融資協助通道」者性質不同於貸款本體；標示「部分待複核」者，部分規格以主管機關公告為準。</p>
+            <p class="loan-total-line">目前收錄貸款共 <b id="loan-total">22</b> 項・全站合計 <b>104</b> 項（補助 82 項＋貸款 22 項）。其中標示「保證通道」「融資協助通道」者性質不同於貸款本體；標示「部分待複核」者，部分規格以主管機關公告為準。</p>
             <div class="summary" id="loan-summary"></div>
             <div class="filters" id="loan-filters">
               <button type="button" class="fbtn" data-f="all" aria-pressed="true">全部</button>
@@ -342,7 +342,7 @@
 
       <footer>
         <p><b>免責聲明：</b>本工具資料整理自政府官方公告，僅供初步媒合參考，不構成申請保證或專業意見；各計畫資格、金額與受理期間以主管機關最新公告為準，申請前請至官方連結確認。</p>
-        <p>資料來源：經濟部中小及新創企業署、經濟部商業發展署、經濟部產業發展署、經濟部產業技術司、勞動部勞動力發展署、文化部、文化內容策進院、農業部、數位發展部數位產業署、原住民族委員會、客家委員會及各縣市政府產業發展／經濟發展／青年事務主管機關等官方公告（查證日期 2026-11-01）。標示「官方未明載」的項目，表示本次查證未取得官方數字，已如實標註、未臆測。</p>
+        <p>資料來源：經濟部中小及新創企業署、經濟部商業發展署、經濟部產業發展署、經濟部產業技術司、勞動部勞動力發展署、文化部、文化內容策進院、農業部、數位發展部數位產業署、原住民族委員會、客家委員會及各縣市政府產業發展／經濟發展／青年事務主管機關等官方公告（查證日期 2026-12-01）。標示「官方未明載」的項目，表示本次查證未取得官方數字，已如實標註、未臆測。</p>
       </footer>
     </div>
 
@@ -383,7 +383,7 @@
       else no.push("限中小企業（資本額 1 億元以下或員工未滿 200 人）");
     }
 
-    /* ================= 補助資料庫：中央計畫 33 項＋地方計畫 38 項，共 71 項（查證 2026-11-01） ================= */
+    /* ================= 補助資料庫：中央計畫 40 項＋地方計畫 42 項，共 82 項（查證 2026-12-01） ================= */
     /* check 回傳 {ok:[], no:[], special:bool}：special=true 表示含工具無法判定的特殊條件 */
     var SUBSIDIES = [
     {
@@ -454,7 +454,7 @@
       region:"全國（製造業）", regionKey:"nationwide", needs:["rd"], maxWan:4000,
       amount:"個案 500 萬、產業聯盟 4,000 萬；納管／特定工廠版 300 萬；不逾 50%，設備費不逾總經費 40%",
       elig:"製造業＋工廠登記＋中小企業＋受國際經貿情勢影響",
-      accept:"全年滾動受理至經費用罄，線上申請",
+      accept:"115 年度已於 2026/11/30 18:00 截止受理（或經費用罄止），待 116 年度公告",
       docs:["線上申請書與研發轉型計畫書","工廠登記證明","公司或商業登記證明","財務報表","受國際情勢影響說明"],
       url:"https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=126262", urlText:"經濟部公告（韌性特別條例補助）",
       check:function(p){
@@ -519,7 +519,7 @@
       region:"全國", regionKey:"nationwide", needs:["digital"], maxWan:300,
       amount:"補助款不逾總經費 50%，每案上限 300 萬元（補助款≦自籌款≦實收資本額）",
       elig:"提案業者（AI 服務商／輔導單位）須帶動 20–50 家店家導入 AI 工具",
-      accept:"依公告梯次受理（第一梯 115/3/31、第二梯 115/8/31 已截止；第三梯須知暫定 116/1/4–1/29，日期以商業署最新公告為準）",
+      accept:"第一梯 115/3/31、第二梯 115/8/31 已截止；第三梯次已於 2026/11/30 17:00 截止（原須知暫定 116/1/4–1/29 已不適用，依經濟部公告為準）；116 年度新梯次待公告",
       docs:["提案計畫書","預定受輔導店家清冊","AI 工具使用 3 個月以上流量證明","教育訓練證明","AI 成熟度評估量表"],
       url:"https://www.aoc.gov.tw/showPublicAttach/458", urlText:"商業發展署公告附件",
       check:function(p){
@@ -641,7 +641,7 @@
       region:"全國", regionKey:"nationwide", needs:["training"], maxWan:null,
       amount:"金額與成數官方未明載（分署提供訓練輔導服務及課程）",
       elig:"就保受僱勞工 50 人以下之小型事業單位",
-      accept:"以當年度各分署公告為準",
+      accept:"116 年度預計自 2026/12/16 起受理至 116/10/31（待各分署正式公告確認）",
       docs:["官方未明載，申請前向轄區分署核實"],
       url:"https://course.taiwanjobs.gov.tw/", urlText:"台灣就業通（訓練課程專區）",
       check:function(p){
@@ -803,7 +803,7 @@
     {
       id:"a28", name:"原住民族創新成長計畫", agency:"原住民族委員會",
       region:"全國（原民企業）", regionKey:"nationwide", needs:["rd"], maxWan:300,
-      amount:"事業成長類 120 萬元；綠色創新類 300 萬元；資本門須占補助款 60% 以上，自籌至少占補助款 30%",
+      amount:"事業成長類 120 萬元；綠色創新類 300 萬元；資本門須占補助款 30% 以上，自籌至少占補助款 12%",
       elig:"公司負責人須為原住民；非獨資者原住民股份或股東人數 80% 以上，或原住民員工達 50% 以上；負責人為原住民之商號亦可",
       accept:"116 年度受理至 2026/12/10 17:00（線上申請）",
       docs:["線上申請表","推動計畫書","立案證明／最新公司變更登記表","勞健保投保資料","聲明書及個資同意書"],
@@ -882,12 +882,118 @@
       region:"全國", regionKey:"nationwide", needs:["marketing"], maxWan:16,
       amount:"單一展覽最高 16 萬元（1 個攤位 12 萬元，每增 1 攤位加 1 萬元）；符合規定費用補助比例最高 90%；新創事業及拓銷新南向國家農業市場業者全年最高 40 萬元",
       elig:"依出進口廠商登記辦法向貿易署登記之公司或商號，於規定期間內具出進口實績、無欠繳推廣貿易服務費、1 年內未受暫停出進口處分；新創事業及新南向農業業者另有專屬資格",
-      accept:"116 年度第 1 次受理至 2026/11/23；補助展覽期間 2027/1/1–6/30",
+      accept:"116 年度第 1 次已於 2026/11/23 截止；第 2 次預計 116 年 4–5 月公告（依貿易署公告為準）",
       docs:["官方未明載，申請前向主管機關核實"],
       url:"https://market.meettaiwan.com/espo/detail.aspx?id=4870&tp=1", urlText:"經濟部補助公司或商號參展專案辦公室公告（116 年度第 1 次）",
       check:function(p){
         var ok=[], no=[], special=true;
         ok.push("須為依出進口廠商登記辦法向貿易署登記之公司或商號，且於規定期間內具出進口實績、無欠繳推廣貿易服務費、1 年內未受暫停出進口處分，工具無法判定");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a34", name:"金屬機電產業升級轉型資源（116 年度）", agency:"經濟部產業發展署",
+      region:"全國", regionKey:"nationwide", needs:["digital"], maxWan:300,
+      amount:"綠色製造管理每案政府經費上限 120 萬元、低碳技術應用 300 萬元，自籌款約占總經費 30%；其餘項目金額依官方申請須知",
+      elig:"具工廠登記之金屬機電製造業者（產業類別 24、25、28、29、30、31），由輔導／執行單位共同提案；一家一年一案",
+      accept:"116 年度受理至 2026/12/22 17:00（線上，dmmap.com.tw）",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://dmmap.com.tw/", urlText:"金屬機電產業升級轉型資源收件網站（116 年度各項申請須知）",
+      check:function(p){
+        var ok=[], no=[], special=false;
+        if(p.industry !== "manufacturing") no.push("限金屬機電製造業者，你的產業不在範圍內");
+        else { ok.push("屬製造業，符合計畫對象方向"); special = true; ok.push("另須具工廠登記且屬產業類別 24、25、28、29、30、31，並由輔導／執行單位共同提案（一家一年一案），工具無法判定"); }
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a35", name:"在職中高齡者及高齡者穩定就業訓練補助（116 年度）", agency:"勞動部勞動力發展署",
+      region:"全國", regionKey:"nationwide", needs:["training"], maxWan:30,
+      amount:"訓練課程費用 70%，每一雇主每年最高 30 萬元",
+      elig:"就業保險投保單位之民營事業單位、私立學校及團體；指派所僱用之中高齡（45–65 歲）及高齡（逾 65 歲）員工參加國內訓練單位公開招訓課程",
+      accept:"每年 12/1–12/31 受理下一年度；116 年度受理 2026/12/1–12/31（線上登錄＋紙本送分署）",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://yct168.wda.gov.tw/cp.aspx?n=9C9A22D14195D75D", urlText:"勞動力發展署雲嘉南分署——在職中高齡者及高齡者穩定就業訓練補助實施計畫",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        ok.push("就業保險投保單位之民營事業單位、私立學校及團體可申請");
+        ok.push("受訓對象須為所僱用之中高齡（45–65 歲）及高齡（逾 65 歲）員工，且須參加國內訓練單位公開招訓課程，工具無法判定");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a36", name:"充電起飛計畫（116 年度）", agency:"勞動部勞動力發展署",
+      region:"全國", regionKey:"nationwide", needs:["training"], maxWan:10,
+      amount:"參訓勞工每人 3 年最高補助 10 萬元（100% 訓練費用）",
+      elig:"受貿易自由化影響產業之在職勞工（年滿 15 歲，具就保／勞保／職災保險或農保被保險人身分）；提案單位為訓練單位（大專校院、職訓機構、勞工團體、工商團體、農漁民團體、研究機構、財團法人、公益社團法人），企業派員工參訓",
+      accept:"116 年度辦訓單位提案受理 2026/12/1 起至 116/10/16（經費用罄得公告備取不再受理）",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://tcnr.wda.gov.tw/cp.aspx?n=BF475350BED709CD", urlText:"勞動力發展署中彰投分署——充電起飛計畫",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        ok.push("企業可指派在職勞工參訓（提案由訓練單位提出）");
+        ok.push("參訓勞工須屬受貿易自由化影響產業，且具就保／勞保／職災保險或農保被保險人身分，工具無法判定");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a37", name:"整合型智慧營運（115 年度）", agency:"經濟部商業發展署",
+      region:"全國", regionKey:"nationwide", needs:["digital"], maxWan:2000, closed:true,
+      amount:"每案補助上限 2,000 萬元，補助款不超過總經費 50%",
+      elig:"智慧營運整合須整合至少 3 處場域、帶動 200 家合作成員、營運效率提升 20%；AI 能源管理須整合至少 3 處改善場域、契約用電容量合計達 500 瓩以上、節能率 10% 以上",
+      accept:"115 年度三梯次皆已截止（第一梯 3/31、第二梯 5/1–6/1、第三梯 7/1–7/31）；116 年度新梯次尚未公告",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://www.moea.gov.tw/MNS/populace/news/wHandNews_File.ashx?file_id=123710", urlText:"提升商業服務業營運效能強化韌性計畫——整合型補助申請須知（115 年 2 月版，經濟部）",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        if(isService(p)) ok.push("屬商業服務業範疇，符合計畫對象方向");
+        else ok.push("本計畫屬提升商業服務業營運效能強化韌性計畫，提案前請對照官方資格確認產業範圍");
+        ok.push("門檻（智慧營運整合：至少 3 處場域、帶動 200 家合作成員、營運效率提升 20%；AI 能源管理：至少 3 處改善場域、契約用電容量合計 500 瓩以上、節能率 10% 以上）工具無法判定");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a38", name:"新創賦能中小企業升級轉型計畫（116 年度）", agency:"經濟部中小及新創企業署",
+      region:"全國", regionKey:"nationwide", needs:["digital"], maxWan:400,
+      amount:"合作共創實證輔導上限 250 萬元、領航示範 400 萬元、延續擴散 100 萬元（實證輔導資源，非現金補助）",
+      elig:"108/1/1 以後設立之新創企業為提案主體（一帶多模式，帶動中小微企業共創）；成員皆須依法辦理國內公司／商業／有限合夥登記；主題：智慧製造與先進流程、智慧服務與品牌價值",
+      accept:"116 年度受理至 2027/1/12 17:00（線上申請）；執行至 116/11/20",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://wwwcdn.sme.gov.tw/article-tw-2275-15374", urlText:"116 年度新創賦能中小企業升級轉型計畫輔導案申請須知公告（中企署）",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        if(p.years < 8) ok.push("設立於 108/1/1 以後（以成立年資推估），符合新創提案主體的年資方向"); else no.push("提案主體須為 108/1/1 以後設立之新創企業，你目前成立 " + p.years + " 年");
+        ok.push("另須採一帶多模式帶動中小微企業共創，且主題屬智慧製造與先進流程或智慧服務與品牌價值，工具無法判定");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a39", name:"IDDI 設計驅動產業創新補助（116 年度）", agency:"經濟部產業發展署",
+      region:"全國", regionKey:"nationwide", needs:["rd"], maxWan:400,
+      amount:"類別一「設計服務能量提升」上限 200 萬元／案；類別二「設計導入創新加值」上限 400 萬元／案；自籌款須超過總經費 50%",
+      elig:"類別一：設計服務業（行業代碼 7402 工業設計業或 7409 其他專門設計業，或取得設計服務機構能量登錄證書）；類別二：依法辦理工廠登記之製造業（須委託一家以上設計公司執行）",
+      accept:"116 年度受理期間官方未明載（資格條件及補助科目範圍已於 115/11/25 公告），以產發署／台灣設計研究院公告為準",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://gazette.nat.gov.tw/egFront/detail.do?metaid=169728", urlText:"經濟部產業發展署公告——116 年 IDDI 補助資格條件及補助科目範圍（行政院公報，115/11/25）",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        if(p.industry === "manufacturing") ok.push("屬製造業，可對照類別二「設計導入創新加值」（須工廠登記並委託一家以上設計公司執行）");
+        else ok.push("類別一限設計服務業（行業代碼 7402／7409 或取得設計服務機構能量登錄證書），本工具產業別無法對應設計服務業，請對照官方資格確認");
+        return {ok:ok, no:no, special:special};
+      }
+    },
+    {
+      id:"a40", name:"智慧農業生態系整合推動及國際布局輸出（116 年度）", agency:"農業部",
+      region:"全國", regionKey:"nationwide", needs:["rd"], maxWan:null,
+      amount:"政府補助比率不超過 50%（補助款＜配合款＜實收資本額）；每案補助上限官方未明載",
+      elig:"國內依法登記之農作／水產／畜牧產製銷企業或提供農事生產者新興科技工具／創新服務之公司（淨值為正、非陸資、非銀行拒絕往來戶）；須至少 3 家不同領域業者組生態系（1 主導＋至少 2 協同，主導業者限申請 1 案），國內至少 3 處實證場域；海外布局經費原則占總經費 20%–50%",
+      accept:"116 年度受理至 2026/12/15（郵寄＋電郵 PDF）；執行期 116/1/1–12/31",
+      docs:["申請表","合作備忘錄或意願書","計畫參與人員資料"],
+      url:"https://www.moa.gov.tw/theme_data.php?theme=publication&id=10057", urlText:"農業部公告——116 年度智慧農業生態系整合推動及國際布局輸出業界參與計畫補助申請",
+      check:function(p){
+        var ok=[], no=[], special=true;
+        if(p.industry === "agriculture") ok.push("屬農業範疇，符合計畫對象方向"); else no.push("限農作／水產／畜牧產製銷企業，或提供農事生產者新興科技工具／創新服務之公司，你的產業不在範圍內");
+        ok.push("另須至少 3 家不同領域業者組生態系（1 主導＋至少 2 協同）、國內至少 3 處實證場域，且淨值為正、非陸資、非銀行拒絕往來戶，工具無法判定");
         return {ok:ok, no:no, special:special};
       }
     },
@@ -967,11 +1073,11 @@
     {
       id:"b08", name:"桃園市產業發展自治條例獎勵", agency:"桃園市政府經濟發展局",
       region:"桃園市", regionKey:"taoyuan", needs:["tax","hire"], maxWan:500,
-      amount:"地價稅及房屋稅最高 120 萬元／年（總部 180 萬）、租金最高 40 萬元／年（總部 60 萬）、利息補貼年利率 1.5% 內最高 150 萬元／年（均 5 年為限）；新增僱用設籍勞工最高 500 萬元／年（2 年）；職訓費 50% 最高 30 萬元（金額為經濟部彙整簡報，依主管機關最新公告為準）",
+      amount:"地價稅及房屋稅最高 120 萬元／年（總部 180 萬）、租金最高 40 萬元／年（總部 60 萬）、利息補貼年利率 1.5% 內最高 150 萬元／年（均 5 年為限）；新增僱用設籍勞工最高 500 萬元／年（2 年）；職訓費 50% 最高 30 萬元，經公立就業服務機構推介新增僱用中高齡失業勞工者最高 40 萬元（已對桃園市產業發展自治條例本文複核）",
       elig:"桃園市新設投資 5,000 萬元以上或增設 3,000 萬元以上之公司／法人／營運總部；產業含航空關聯、物流、文創、雲端、循環經濟、生技醫療、會展、複合休閒等",
       accept:"依自治條例及經發局公告",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://investtaiwan.nat.gov.tw/getFile?file=84c87916-a9c5-4349-8957-98730117f202.pdf&Fun=ArticleAction&lang=cht", urlText:"經濟部投資臺灣事務所彙整簡報（PDF）",
+      url:"http://law.tycg.gov.tw/LawContent.aspx?id=GL000286", urlText:"桃園市產業發展自治條例本文（桃園市主管法規共用系統）",
       check:function(p){ var ok=[], no=[]; cityGate(p, "taoyuan", "桃園市", ok, no); ok.push("投資門檻（新設 5,000 萬元以上或增設 3,000 萬元以上）與產業類別工具無法判定"); return {ok:ok, no:no, special:true}; }
     },
     {
@@ -1041,7 +1147,7 @@
       region:"彰化縣", regionKey:"changhua", needs:["rd"], maxWan:50,
       amount:"每案最高 50 萬元；租金（6 個月）／裝潢各不逾補助總額 30%，生財器具不逾單價 70% 且不逾總額 30%",
       elig:"設籍彰化縣 18–45 歲青年，3 年內創業輔導課程 30 小時以上，負責人之事業體登記未滿 3 年",
-      accept:"分四梯次收件（115 年度至 11/30）",
+      accept:"115 年度第四梯次已於 2026/11/30 截止（審查 116 年 1 月）；116 年度新梯次尚未公告",
       docs:["申請表","計畫書","經費概算表","創業課程證明","身分證明","登記證明","身分關係聲明書"],
       url:"https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/Download.ashx?FileID=3929&id=GL000208&type=LAW", urlText:"彰化縣青年創業圓夢補助規定（彰化縣法規 PDF）",
       check:function(p){ var ok=[], no=[]; var sp = residenceGate(p, "changhua", "彰化縣", ok, no);
@@ -1082,12 +1188,12 @@
     },
     {
       id:"b19", name:"苗栗縣地方型 SBIR", agency:"苗栗縣政府工商發展處",
-      region:"苗栗縣", regionKey:"miaoli", needs:["rd"], maxWan:null, pending:true,
-      amount:"金額／成數／資格官方未明載（計畫辦理中，縣府官網未公開申請須知）",
+      region:"苗栗縣", regionKey:"miaoli", needs:["rd"], maxWan:100,
+      amount:"115 年度每案補助上限 100 萬元，不超過計畫總經費 50%；受理 115/4/8–6/10 已截止，116 年度尚未公告",
       elig:"設籍苗栗縣中小企業（官方未明載）",
-      accept:"依縣府公告",
+      accept:"115 年度已於 2026/6/10 截止；116 年度待縣府公告",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://www.miaoli.gov.tw/", urlText:"苗栗縣政府官網",
+      url:"https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=9707&s=946111", urlText:"苗栗縣政府公告（115 年度地方型 SBIR）",
       check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "miaoli", "苗栗縣", ok, no); smeGate(p, ok, no); return {ok:ok, no:no, special:true}; }
     },
     {
@@ -1137,12 +1243,12 @@
     },
     {
       id:"b24", name:"臺南市投資獎勵補助（促進科技與新創產業發展自治條例）", agency:"臺南市政府經濟發展局",
-      region:"臺南市", regionKey:"tainan", needs:["tax"], maxWan:600,
-      amount:"租金 50% 每年不逾 60 萬元（5 年總額 300 萬元）；職訓費 50% 每年不逾 10 萬元（5 年 50 萬元）；房屋稅及地價稅前 2 年全額、後 3 年 50%，每年不逾 120 萬元（5 年總額 600 萬元；數字為經濟部招商中心彙整，依自治條例本文為準）",
+      region:"臺南市", regionKey:"tainan", needs:["tax"], maxWan:1000,
+      amount:"租金 50% 每年不逾 60 萬元（5 年總額 300 萬元）；職訓費 50% 每年不逾 10 萬元（5 年 50 萬元）；房屋稅及地價稅前 2 年全額、後 3 年 50%（金額上限由主管機關另定，條例本文未明載）；技術開發或創新服務研發最高 100 萬元；同一投資計畫受補助總金額不逾 1,000 萬元（已對 107 年版自治條例本文複核；修正草案未三讀，門檻與金額若修正將大幅變動）",
       elig:"設立臺南市且有獨立統編之公司；新設投資 5,000 萬元以上或增設 3,000 萬元以上",
       accept:"官方未明載",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://investtaiwan.nat.gov.tw/getFile?file=84c87916-a9c5-4349-8957-98730117f202.pdf&Fun=ArticleAction&lang=cht", urlText:"經濟部投資臺灣事務所彙整簡報（PDF）",
+      url:"https://w3fs.tainan.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMjIvcmVsZmlsZS8xMDA4OC84NzgzMjExLzNmMWY2YmNjLTNiM2QtNGQxYS1iNWU4LWJlYTk4NjFmMjY3OC5wZGY%3d", urlText:"臺南市促進科技與新創產業發展自治條例修正對照表（含現行條文）",
       check:function(p){ var ok=[], no=[]; cityGate(p, "tainan", "臺南市", ok, no); ok.push("投資門檻（新設 5,000 萬元以上或增設 3,000 萬元以上）工具無法判定，另須有獨立統一編號"); return {ok:ok, no:no, special:true}; }
     },
     {
@@ -1171,21 +1277,21 @@
     {
       id:"b27", name:"嘉義縣地方型 SBIR", agency:"嘉義縣政府經濟發展處",
       region:"嘉義縣", regionKey:"chiayi-county", needs:["rd"], maxWan:null, pending:true,
-      amount:"金額／成數／期限官方未明載（計畫辦理中，縣府官網未公開申請須知）",
+      amount:"115 年度已辦理，受理至 115/7/10 已截止；單案上限以縣府公告為準（官方未明載）",
       elig:"設籍嘉義縣中小企業（官方未明載）",
-      accept:"依縣府公告",
+      accept:"115 年度已於 2026/7/10 截止；116 年度待縣府公告",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://www.cyhg.gov.tw/", urlText:"嘉義縣政府官網",
+      url:"https://startup.sme.gov.tw/home/modules/funding/detail/index.php?sId=110", urlText:"嘉義縣地方型 SBIR（115 年度，新創圓夢網）",
       check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "chiayi-county", "嘉義縣", ok, no); smeGate(p, ok, no); return {ok:ok, no:no, special:true}; }
     },
     {
       id:"b28", name:"屏東縣地方型 SBIR", agency:"屏東縣政府",
-      region:"屏東縣", regionKey:"pingtung", needs:["rd"], maxWan:null, pending:true,
-      amount:"金額／成數／期限官方未明載（計畫辦理中，縣府官網未公開申請須知）",
+      region:"屏東縣", regionKey:"pingtung", needs:["rd"], maxWan:100,
+      amount:"115 年度單案上限 100 萬元（共同申請 2 家各別上限亦為 100 萬元），不超過計畫總經費 50%；受理至 115/7/17 15:00 已截止，116 年度尚未公告",
       elig:"設籍屏東縣中小企業（官方未明載）",
-      accept:"依縣府公告",
+      accept:"115 年度已於 2026/7/17 截止；116 年度待縣府公告",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://www.pthg.gov.tw/", urlText:"屏東縣政府官網",
+      url:"https://pthg-sbir.nptu.edu.tw/", urlText:"屏東縣地方型 SBIR 計畫官網",
       check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "pingtung", "屏東縣", ok, no); smeGate(p, ok, no); return {ok:ok, no:no, special:true}; }
     },
     {
@@ -1239,11 +1345,11 @@
     {
       id:"b33", name:"臺東縣地方型 SBIR", agency:"臺東縣政府財政及經濟發展處",
       region:"臺東縣", regionKey:"taitung", needs:["rd"], maxWan:null, pending:true,
-      amount:"金額／成數官方未明載（辦理逾 15 年，官方申請須知未公開取得）",
+      amount:"115 年度已辦理，受理至 115/3/31 已截止；單案上限以縣府公告為準（官方未明載）",
       elig:"設籍臺東縣中小企業（官方未明載）",
-      accept:"依縣府公告",
+      accept:"115 年度已於 2026/3/31 截止；116 年度待縣府公告",
       docs:["官方未明載，申請前向主管機關核實"],
-      url:"https://www.taitung.gov.tw/", urlText:"臺東縣政府官網",
+      url:"https://taitungsbir.taitung.gov.tw/", urlText:"臺東縣地方型 SBIR 計畫官網",
       check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "taitung", "臺東縣", ok, no); smeGate(p, ok, no); return {ok:ok, no:no, special:true}; }
     },
     {
@@ -1284,7 +1390,7 @@
       region:"高雄市", regionKey:"kaohsiung", needs:["rd"], maxWan:30,
       amount:"最高補助 30 萬元（補助項目：營業場所裝修、商品包裝設計、數位服務及網路行銷；補助比例官方未明載）",
       elig:"設籍高雄市滿半年、年滿 18 歲，於公、民有市場營業且符合相關資格之攤商（自 114 年起不再以青年年齡為限，推動全齡創業）",
-      accept:"115 年度受理至 2026/11/23（郵寄或親送）",
+      accept:"115 年度已於 2026/11/23 截止，待 116 年度公告",
       docs:["官方未明載，申請前向主管機關核實"],
       url:"https://edbkcg.kcg.gov.tw/", urlText:"高雄市政府經濟發展局官網（公告查詢）",
       check:function(p){ var ok=[], no=[]; cityGate(p, "kaohsiung", "高雄市", ok, no); residenceGate(p, "kaohsiung", "高雄市", ok, no);
@@ -1302,6 +1408,55 @@
       url:"https://youth.tycg.gov.tw", urlText:"桃園市政府青年事務局官網",
       check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "taoyuan", "桃園市", ok, no);
         ok.push("另須限藝術工藝、技術工藝、餐飲、美容美髮四產業之一，且具專業技術並有創業規劃，工具無法判定");
+        return {ok:ok, no:no, special:true}; }
+    },
+    {
+      id:"b39", name:"臺北市 115 年度第 2 梯次主題式研發補助「AI 創新應用」（SITI）", agency:"臺北市政府產業發展局",
+      region:"臺北市", regionKey:"taipei", needs:["rd"], maxWan:200, closed:true,
+      amount:"每案補助 200 萬元（計畫總經費至少 400 萬元，補助最高 50%），預計補助 15 案",
+      elig:"於臺北市完成登記之公司、商業或所在地登記於本市之外國公司，設立登記滿 1 年以上；須具自主核心技術開發，單純採購或導入既有 AI 軟硬體、現成 AI 服務不在補助範圍",
+      accept:"115 年度第 2 梯次受理 115/11/2–11/30 已截止；計畫期程 115/12/1–116/11/30；116 年度梯次主題與時程以產發局公告為準",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://www.industry-incentive.taipei/news_detail/497", urlText:"臺北市產業發展局公告（SITI 主題式研發補助）",
+      check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "taipei", "臺北市", ok, no);
+        if(p.years >= 1) ok.push("設立登記滿 1 年以上"); else no.push("須設立登記滿 1 年以上，你目前成立未滿 1 年");
+        ok.push("另須具自主核心技術開發，單純採購或導入既有 AI 軟硬體、現成 AI 服務不在補助範圍，工具無法判定");
+        return {ok:ok, no:no, special:true}; }
+    },
+    {
+      id:"b40", name:"新北市因應美國關稅鼓勵廠商國際參展補助（115 年度）", agency:"新北市政府經濟發展局",
+      region:"新北市", regionKey:"newtaipei", needs:["marketing"], maxWan:12,
+      amount:"補助 50%（限場地租金與場地裝潢）；個別參展依攤位面積上限 4／8／12 萬元；工商團體組團每家最高 8 萬元",
+      elig:"依法於新北市完成登記之公司、行號或工廠（含已納管之未登工廠）；近 1 年須具出口美國實績；參加美國以外其他國家之國外實體展售活動並完成設攤",
+      accept:"展覽時間公告日起至 115/12/31；須於展覽開始日前 10 日送達申請文件（郵寄或親送招商科）",
+      docs:["申請書封面","申請表","執行規劃","經費概算表","設立證明／工廠登記證","近 1 年出口美國之證明文件"],
+      url:"https://www.economic.ntpc.gov.tw/Api/News/Page?id=8254", urlText:"新北市政府經濟發展局公告——115 年度因應美國關稅鼓勵廠商國際參展補助申請計畫",
+      check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "newtaipei", "新北市", ok, no);
+        ok.push("另須近 1 年具出口美國實績，且參加美國以外其他國家之國外實體展售活動並完成設攤，工具無法判定");
+        return {ok:ok, no:no, special:true}; }
+    },
+    {
+      id:"b41", name:"新北市中小企業信用保證融資貸款利息補貼（因應美國關稅）", agency:"新北市政府經濟發展局",
+      region:"新北市", regionKey:"newtaipei", needs:["tax"], maxWan:null,
+      amount:"核貸期間 1 年八成利息補貼（目前貸款利率 3.045%）；貸款額度最高 200 萬元；補貼金額以實際繳息為準，先繳 1 年利息再持收據請領",
+      elig:"申請並通過新北市信保融資貸款、直接或間接受美國關稅影響之企業；補貼期間不得調降員工薪資及資遣員工",
+      accept:"公告起至 115/12/31",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://www.economic.ntpc.gov.tw/Api/News/Page?id=6982", urlText:"新北市政府經濟發展局公告——新北市中小企業信用保證融資貸款利息補貼",
+      check:function(p){ var ok=[], no=[]; var sp = cityGate(p, "newtaipei", "新北市", ok, no);
+        ok.push("另須已申請並通過新北市信保融資貸款，且直接或間接受美國關稅影響；補貼期間不得調降員工薪資及資遣員工，工具無法判定");
+        return {ok:ok, no:no, special:true}; }
+    },
+    {
+      id:"b42", name:"高雄市亞灣智慧科技創新園區辦公空間進駐補助", agency:"高雄市政府經濟發展局",
+      region:"高雄市", regionKey:"kaohsiung", needs:["tax"], maxWan:null,
+      amount:"審定房租第 1–2 年全額補助、第 3–4 年 4 成、第 5–6 年 2 成，共 6 年",
+      elig:"高雄新設立登記之公司／分公司／營運處／技術研發中心等，新增投資 500 萬元以上且新聘員工 5 人以上，或資本額 100 萬元以上或新聘員工 5 人以上且符合經濟部具創新能力之新創事業認定原則；原已於高雄設立者另設據點門檻為新增投資 1,000 萬元以上或新聘 10 人以上；須屬智慧科技相關產業，最少進駐 8 年；淨值為正、非陸資",
+      accept:"公告日起至 115/12/31（郵寄，以郵戳為憑）",
+      docs:["官方未明載，申請前向主管機關核實"],
+      url:"https://edbkcg.kcg.gov.tw/News_Content.aspx?n=9A7F03ABA05E4DEF&sms=BE8A73D3A0435784&s=E8AE46C1A762F59E", urlText:"高雄市政府經濟發展局公告——亞灣智慧科技創新園區辦公空間進駐補助計畫（115/7/31）",
+      check:function(p){ var ok=[], no=[]; cityGate(p, "kaohsiung", "高雄市", ok, no);
+        ok.push("投資／新聘門檻（新設立：新增投資 500 萬元以上且新聘 5 人以上等；原已設立另設據點：新增投資 1,000 萬元以上或新聘 10 人以上）、智慧科技產業屬性與最少進駐 8 年等條件，工具無法判定");
         return {ok:ok, no:no, special:true}; }
     }
     ];
@@ -1364,7 +1519,7 @@
           '<dl class="grid2">' +
           '<div><dt>適用地區</dt><dd>' + esc(s.region) + '</dd></div>' +
           '<div><dt>受理方式</dt><dd>' + esc(s.accept) + '</dd></div>' +
-          '<div><dt>查證日期</dt><dd>2026-11-01</dd></div>' +
+          '<div><dt>查證日期</dt><dd>2026-12-01</dd></div>' +
           '</dl>' +
           '<p class="desc"><b>資格摘要</b>' + esc(s.elig) + '</p>' + reasons +
           '<details><summary>應備文件（' + s.docs.length + ' 項）</summary><ul>' + docs + '</ul></details>' +
@@ -1385,16 +1540,16 @@
       };
     }
 
-    /* ================= 貸款資料庫：22 項 L01–L22（查證 2026-11-01） ================= */
+    /* ================= 貸款資料庫：22 項 L01–L22（查證 2026-12-01） ================= */
     /* channel:"guarantee"=保證通道、channel:"assist"=融資協助通道（性質不同於貸款本體）；pending:true=部分待複核 */
     /* check 回傳 {ok:[], fix:[], no:[]}：no=資格不符；fix=補件或調整後可符合 */
     var LOANS = [
     {
       id:"L01", name:"青年創業貸款", agency:"經濟部中小及新創企業署",
       capWan:1800, capText:"週轉最高 600 萬元；資本最高計畫經費 8 成、上限 1,200 萬元；同一負責人合計不逾 1,800 萬元",
-      rateText:"郵儲二年期定儲機動 +0.575%；歸戶 100 萬元以下部分依貸款利率補貼最長 5 年（利息補貼上限仍為歸戶 100 萬元，未隨保證門檻調高；2025/7/1 更名，原青年創業及啟動金貸款）",
+      rateText:"郵儲二年期定儲機動 +0.575%；利息補貼僅適用 109/8/1–111/3/31 間申請且符合規定之貸款（歸戶 100 萬元以下、補貼最長 5 年），2026 年新申請者須向承貸銀行確認有無補貼（2025/7/1 更名，原青年創業及啟動金貸款）",
       termText:"週轉最長 6 年（寬限 2 年）；資本廠房最長 20 年（寬限 5 年）、設備最長 7 年（寬限 3 年）",
-      guarText:"8–9 成（新增貸款歸戶 150 萬元以下 9.5 成、批次 10 成；9.5 成門檻自 2026/9/1 由 100 萬元放寬至 150 萬元）",
+      guarText:"8–9 成（新增貸款歸戶 150 萬元以下 9.5 成、批次 10 成；9.5 成門檻自 2026/7/1 由 100 萬元放寬至 150 萬元）",
       desc:"設立未滿 8 年中小企業（非金融保險／特殊娛樂），負責人 18–45 歲、自然人出資占資本額 20% 以上，3 年內創業課程 20 小時或 2 學分。",
       docs:["創業貸款計畫書（150 萬元以下得以申請表代之）","身分證明","登記證明","課程證明","聯徵同意書"],
       url:"https://law.moea.gov.tw/Download.ashx?FileID=192897&id=63421&type=HLAW", urlText:"青年創業貸款要點第八點、第九點修正對照表（經濟部法規系統）",
@@ -1484,17 +1639,17 @@
     },
     {
       id:"L06", name:"文化創意產業優惠貸款", agency:"文化部",
-      capWan:10000, capText:"計畫需要 8 成為限，第一類每件最高 1 億元、第二類每件最高 1,000 萬元，同一企業總額度最高 1 億元",
-      rateText:"中長期資金運用利率＋銀行加碼（不逾 2%）；第二類利息補貼年利率 1.5% 最長 5 年",
+      capWan:10000, capText:"計畫需要 8 成為限，第一類每件最高 1 億元、第二類每件最高 3,000 萬元，同一企業總額度最高 1 億元",
+      rateText:"中長期資金運用利率＋銀行加碼（不逾 2%）；第二類利息補貼年利率 2% 最長 5 年（同一企業可申請補貼之貸款總額度以 3,000 萬元為限）",
       termText:"有形資產最長 15 年（寬限 3 年）；無形資產／研發最長 7 年（寬限 2 年）；週轉最長 5 年（寬限 1 年）",
       guarText:"擔保不足得移送信保基金",
-      desc:"第一類文創產業依法登記業者；第二類另須符合中小企業認定。",
+      desc:"第一類文創產業依法登記業者；第二類另須符合中小企業認定。另文策院自 110/3/1 起另有加強文創升級轉型貸款要點（新架構），適用範圍與額度不同，申請前向文策院確認。",
       docs:["貸款計畫書","登記證明","文創類別認定文件","身分證明","財務資料"],
-      url:"https://www.lawtw.com/archives/392730", urlText:"文化創意產業優惠貸款要點說明",
+      url:"https://law.moc.gov.tw/LawContent.aspx?id=GL000071", urlText:"文化創意產業優惠貸款要點（文化部主管法規共用系統，現行法規）",
       check:function(p,l){
         var ok=[], fix=[], no=[];
         if(p.industry === "culture") ok.push("屬文化創意產業，符合計畫對象"); else no.push("限文化創意產業依法登記業者，你的產業不在範圍內");
-        if(l.amount <= 10000) ok.push("需求金額在第一類每件 1 億元上限內（第二類每件上限 1,000 萬元，類別由審查核定）"); else fix.push("需求超過同一企業總額度 1 億元上限");
+        if(l.amount <= 10000) ok.push("需求金額在第一類每件 1 億元上限內（第二類每件上限 3,000 萬元，類別由審查核定）"); else fix.push("需求超過同一企業總額度 1 億元上限");
         ok.push("第二類另須符合中小企業認定，送件前請確認類別");
         return {ok:ok, fix:fix, no:no};
       }
@@ -1634,7 +1789,7 @@
     {
       id:"L14", name:"高雄市青年創業貸款（含青創雄挺利利息補貼）", agency:"高雄市政府青年局",
       capWan:400, capText:"公司／商業單次最高 200 萬元、小規模商業 50 萬元，累計最高 400 萬元",
-      rateText:"上限郵儲 +1.155%；歸戶 200 萬元以內、年利率上限 2.5%、最長 5 年利息補貼",
+      rateText:"上限郵儲 +1.155%；歸戶 200 萬元以內、年利率上限 2.5%、最長 5 年利息補貼（第一期 115/7/1–12/31，第二期 116/1/1–6/30，經費用罄可提前停止）",
       termText:"最長 7 年（寬限最長 1 年）",
       guarText:"依信保基金規定",
       desc:"登記高雄市、設立未滿 5 年、資本額 1,000 萬元以下，負責人設籍高雄市 3 個月以上、18–45 歲，創業課程 20 小時，非金融／保險／特殊娛樂。",
@@ -1836,7 +1991,7 @@
           '<p class="desc"><b>資格摘要（適用對象）</b>' + esc(x.desc) + '</p>' + reasons +
           '<details><summary>應備文件（' + x.docs.length + ' 項）</summary><ul>' + docs + '</ul></details>' +
           '<a class="official" href="' + x.url + '" target="_blank" rel="noopener">官方連結：' + esc(x.urlText) + ' →</a>' +
-          '<div class="verify-line">查證日期：2026-11-01</div>' +
+          '<div class="verify-line">查證日期：2026-12-01</div>' +
           '</article>';
       }).join("");
     }
